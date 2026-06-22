@@ -18,3 +18,7 @@ Este repositório foi criado durante uma aula prática introdutória sobre GitHu
 ## Meu objetivo no curso
 
 Quero aprender a desenvolver sistemas, sites e aplicativos que possam resolver problemas reais.
+
+## Meu primeiro contato com GitHub
+
+Nesta aula, aprendi a criar um repositório, editar arquivos, fazer commits, criar uma branch e abrir um pull request.
